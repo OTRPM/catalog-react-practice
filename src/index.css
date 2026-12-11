@@ -3,6 +3,30 @@
   padding: 0;
 }
 
+:root {
+  --border-color: #606A72;
+  --bg-body-color: #F9F2E8;
+  --text-color: #18120C;
+
+  --bg-card-color: #FBE2C4;
+  --text-card-catalog: #4A7665;
+  --color-of-the-add-to-cart-icon: #094738;
+
+
+  --text-header-color: #FFFEFF;
+  --bg-header-color: #30383A;
+  --bg-selection: rgb(56 203 169 / 0.6);
+  --bg-menu-header: #235B52;
+  --bg-menu-header-hover: rgb(56 203 169 / 0.6);
+
+
+  --text-logo-color: #F6f4EB;
+  --underlining-logo: #206152;
+
+  --bg-text-footer: #d3cfc7;
+}
+
 body {
-  background-color: #262643;
+  font-family: sans-serif;
+  background-color: var(--bg-body-color);
 }

@@ -1,15 +1,67 @@
+.header {
+    padding: 1rem 0;
+    background: var(--bg-header-color);
+    border-bottom: 2px solid var(--border-color);
+
+}
+
 .menu {
     display: flex;
-     justify-content: space-between;
+    justify-content: space-between;
     padding: 1rem 5rem;
-    background-color: #181829;
 
-    border-bottom: #000000 1px solid;
 
+    margin: 0 1rem;
+    border-radius: 20px;
+
+
+}
+.menu-item {
+    padding: 7px 55px;
+    border-radius: 10px;
+}
+
+.selection {
+    background: var(--bg-selection);
+    box-shadow: 0 0 18px var(--bg-menu-header-hover);
 }
 
 a {
-  text-decoration: none;
-    color: #afafba;
-    font-size: 1.5rem;
+    text-decoration: none;
+    color: var(--text-header-color);
+    transition: 0.4s;
 }
+
+.menu a:hover {
+    box-shadow: 0 0 18px var(--bg-menu-header-hover);
+    background-color: var(--bg-menu-header-hover);
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+
+
+    font-size: 1.5rem;
+    font-weight: bold;
+    transition: 0.4s;
+}
+
+h1 {
+    color: var(--text-logo-color);
+    border-bottom: var(--underlining-logo) 2px solid;
+    padding: 0 2rem;
+    font-family: "Agency FB";
+    font-size: 5rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+    margin-bottom: 1rem;
+    cursor: pointer;
+}
+

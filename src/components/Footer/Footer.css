@@ -1,0 +1,22 @@
+.footer {
+
+
+    background-color: var(--bg-header-color);
+    padding: 1rem 0;
+    color: var(--text-header-color);
+}
+.info-footer {
+    color: var(--bg-text-footer);
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.footer-block {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    justify-content: center;
+    gap: 3rem;
+
+    max-width: 1200px;
+    margin: 0 auto;
+}

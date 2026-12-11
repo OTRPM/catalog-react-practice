@@ -1,0 +1,70 @@
+.container-card {
+
+    gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+
+    max-width: 1200px;
+
+    margin: 3rem auto;
+}
+
+.card {
+    box-sizing: border-box;
+    border: 1px solid transparent;
+
+    border-radius: 10px;
+    padding: 15px;
+    background-color: var(--bg-card-color);
+
+    outline: none;
+    transition: 0.4s ease;
+}
+
+.card:hover {
+    border:  1px solid var(--border-color);
+    box-shadow: 0 0 10px var(--border-color);
+
+}
+
+.container-info-card {
+    margin-top: 1rem;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 1.2rem;
+}
+
+.info-about-the-item {
+    color: var(--text-card-catalog);
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.img-card {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+
+}
+
+.add-to-cart-icon-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--color-of-the-add-to-cart-icon);
+    height: 40px;
+    width: 40px;
+
+    border-radius: 50px;
+
+    cursor: pointer;
+}
+
+.plus {
+
+    font-size: 2rem;
+}
+
