@@ -6,7 +6,7 @@ function Header() {
         <>
             <div className="header">
                     <div className="logo">
-                        <h1>LABEL STORE</h1>
+                        <h1>SHOP</h1>
                     </div>
                 <div className='menu'>
                     <a className='menu-item' href='#'>Главная</a>

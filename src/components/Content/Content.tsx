@@ -4,23 +4,42 @@ import '../../index.css';
 function Content() {
     return (
     <>
-
+<main>
 <div className="container-card">
 
         <div className="card">
 
             <div className="img">
-                <img className="img-card" src="/img/109805532b_b_27_500.jpg" alt="кожанная куртка"/>
+                <img className="img-card" src="/img/400x400nocrop.png" alt="молоко"/>
+            </div>
+            <div className="container-info-card">
+                <div className="info-about-the-item">
+                    <p className="product-name">Молоко питьевое «Савушкин продукт» 1.5%, 1л</p>
+                    <p className="price">1.60BYN</p>
+                </div>
+
+                <div className="add-to-cart-icon-container">
+                    <a href="#" className="plus">ЗАКАЗАТЬ</a>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div className="card">
+
+            <div className="img">
+                <img className="img-card" src="/img/400x400nocrop%20(1).png" alt="Кефир"/>
             </div>
 
             <div className="container-info-card">
                 <div className="info-about-the-item">
-                    <p className="product-name">Кожанная куртка</p>
-                    <p className="price">$150</p>
+                    <p className="product-name">Кефир «Славянские традиции» 3,2%, 900 г, 920г</p>
+                    <p className="price">2.27BYN</p>
                 </div>
 
                 <div className="add-to-cart-icon-container">
-                    <a href="#" className="plus">+</a>
+                    <a href="#" className="plus">ЗАКАЗАТЬ</a>
                 </div>
             </div>
 
@@ -29,17 +48,17 @@ function Content() {
         <div className="card">
 
             <div className="img">
-                <img className="img-card" src="/img/110760127b_18_d_500.jpg" alt="брюки"/>
+                <img className="img-card" src="/img/400x400nocrop.jpg" alt="сметана"/>
             </div>
 
             <div className="container-info-card">
                 <div className="info-about-the-item">
-                    <p className="product-name">Брюки</p>
-                    <p className="price">$50</p>
+                    <p className="product-name">Сметана "Брест-Литовск" 15% 380 г, 380г</p>
+                    <p className="price">2.89BYN</p>
                 </div>
 
                 <div className="add-to-cart-icon-container">
-                    <a href="#" className="plus">+</a>
+                    <a href="#" className="plus">ЗАКАЗАТЬ</a>
                 </div>
             </div>
 
@@ -48,17 +67,17 @@ function Content() {
         <div className="card">
 
             <div className="img">
-                <img className="img-card" src="/img/112007602b_16_d_500%20(1).jpg" alt="Зимняя куртка"/>
+                <img className="img-card" src="/img/400x400nocrop%20(2).png" alt="хлеб"/>
             </div>
 
             <div className="container-info-card">
                 <div className="info-about-the-item">
-                    <p className="product-name">Зимняя куртка</p>
-                    <p className="price">$200</p>
+                    <p className="product-name">Хлеб тостовый светлый 500г(Элит),552г</p>
+                    <p className="price">2.03BYN</p>
                 </div>
 
                 <div className="add-to-cart-icon-container">
-                    <a href="#" className="plus">+</a>
+                    <a href="#" className="plus">ЗАКАЗАТЬ</a>
                 </div>
             </div>
 
@@ -67,17 +86,17 @@ function Content() {
         <div className="card">
 
             <div className="img">
-                <img className="img-card" src="/img/112104653b_8_d_500.jpg" alt="вязанная шапка"/>
+                <img className="img-card" src="/img/400x400nocrop%20(1).jpg" alt="сырок"/>
             </div>
 
             <div className="container-info-card">
                 <div className="info-about-the-item">
-                    <p className="product-name">Вязанная шапка</p>
-                    <p className="price">$30</p>
+                    <p className="product-name">Сырок творожный глазированный Топ клубника 20%, 40г</p>
+                    <p className="price">0,96BYN</p>
                 </div>
 
                 <div className="add-to-cart-icon-container">
-                    <a href="#" className="plus">+</a>
+                    <a href="#" className="plus">ЗАКАЗАТЬ</a>
                 </div>
             </div>
 
@@ -86,74 +105,17 @@ function Content() {
         <div className="card">
 
             <div className="img">
-                <img className="img-card" src="/img/Basic-shaggy-knit.jpg" alt="Свитшот"/>
+                <img className="img-card" src="/img/400x400nocrop%20(3).png" alt="конфеты Toffifee"/>
             </div>
 
             <div className="container-info-card">
                 <div className="info-about-the-item">
-                    <p className="product-name">Свитшот</p>
-                    <p className="price">$90</p>
+                    <p className="product-name">Конфеты «Toffifee» 125 г,152г</p>
+                    <p className="price">7.99BYN</p>
                 </div>
 
                 <div className="add-to-cart-icon-container">
-                    <a href="#" className="plus">+</a>
-                </div>
-            </div>
-
-        </div>
-
-        <div className="card">
-
-            <div className="img">
-                <img className="img-card" src="/img/Signature-Stripe.jpg" alt="вязанная шапка"/>
-            </div>
-
-            <div className="container-info-card">
-                <div className="info-about-the-item">
-                    <p className="product-name">Хлопковая рубашка</p>
-                    <p className="price">$15</p>
-                </div>
-
-                <div className="add-to-cart-icon-container">
-                    <a href="#" className="plus">+</a>
-                </div>
-            </div>
-
-        </div>
-
-        <div className="card">
-
-            <div className="img">
-                <img className="img-card" src="/img/112214003b_18_d_500.jpg" alt="Бархатные штаны"/>
-            </div>
-
-            <div className="container-info-card">
-                <div className="info-about-the-item">
-                    <p className="product-name">Бархатные штаны</p>
-                    <p className="price">$190</p>
-                </div>
-
-                <div className="add-to-cart-icon-container">
-                    <a href="#" className="plus">+</a>
-                </div>
-            </div>
-
-        </div>
-
-        <div className="card">
-
-            <div className="img">
-                <img className="img-card" src="/img/113666320_1_d_500.jpg" alt="Кроссовки NIKE"/>
-            </div>
-
-            <div className="container-info-card">
-                <div className="info-about-the-item">
-                    <p className="product-name">Кроссовки NIKE</p>
-                    <p className="price">$340</p>
-                </div>
-
-                <div className="add-to-cart-icon-container">
-                    <a href="#" className="plus">+</a>
+                    <a href="#" className="plus">ЗАКАЗАТЬ</a>
                 </div>
             </div>
 
@@ -161,6 +123,7 @@ function Content() {
 
 
 </div>
+</main>
     </>
     );
 }

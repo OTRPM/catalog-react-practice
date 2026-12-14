@@ -1,8 +1,13 @@
 * {
   margin: 0;
   padding: 0;
-}
 
+}
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
 :root {
   --border-color: #606A72;
   --bg-body-color: #F9F2E8;
@@ -29,4 +34,5 @@
 body {
   font-family: sans-serif;
   background-color: var(--bg-body-color);
+  width: 100%;
 }

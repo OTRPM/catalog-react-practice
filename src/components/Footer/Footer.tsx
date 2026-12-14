@@ -7,8 +7,7 @@ function Footer (){
         <div className='footer'>
             <div className="footer-block">
                 <div className="logo-footer">
-                    <h2 className="logo-footer">LABEL STORE</h2>
-                    <p className="info-footer">онлайн‑пространство для тех, кто ценит стиль, комфорт и качество. Мы собрали коллекции одежды от проверенных брендов, чтобы каждый мог легко найти вещи для повседневной жизни, работы или особых событий.</p>
+                    <h2 className="logo-footer-name">SHOP</h2>
                 </div>
                 <div className="opening-hours-container">
                     <h4>Время работы</h4>

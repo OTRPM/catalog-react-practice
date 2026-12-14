@@ -2,7 +2,8 @@
 
     gap: 20px;
     display: grid;
-    grid-template-columns: repeat(4,1fr);
+    grid-template-columns: repeat(3,1fr);
+
 
     max-width: 1200px;
 
@@ -14,11 +15,16 @@
     border: 1px solid transparent;
 
     border-radius: 10px;
-    padding: 15px;
+    padding: 25px 15px;
     background-color: var(--bg-card-color);
 
     outline: none;
     transition: 0.4s ease;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
 }
 
 .card:hover {
@@ -31,8 +37,9 @@
     margin-top: 1rem;
 
     display: flex;
-    justify-content: space-between;
-    gap: 1.2rem;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
 }
 
 .info-about-the-item {
@@ -42,29 +49,56 @@
 }
 
 .img-card {
-    display: block;
     width: 100%;
     height: auto;
     border-radius: 10px;
+    padding: 20px 0;
+    background-color: white;
 
 }
 
 .add-to-cart-icon-container {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    background-color: var(--color-of-the-add-to-cart-icon);
-    height: 40px;
-    width: 40px;
-
-    border-radius: 50px;
-
     cursor: pointer;
 }
 
 .plus {
+    background-color: var(--color-of-the-add-to-cart-icon);
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 8px;
 
-    font-size: 2rem;
+    padding: 8px 17px;
 }
+
+.plus:hover {
+    box-shadow: 0 0 18px var(--bg-menu-header-hover);
+    background-color: var(--bg-menu-header-hover);
+}
+
+.product-name {
+    font-size: 1.3rem;
+}
+
+.price {
+    font-size: 1.6rem;
+    margin-top: 10px;
+}
+
+
+
+@media (max-width: 768px) {
+    .container-card {
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .container-card {
+        display: grid;
+        grid-template-columns: 1fr;
+        margin: 0 1rem;
+    }
+}
+
 
